@@ -1,5 +1,5 @@
 name: Vistodajw Blink Engine
-version: "0.26.0-jw5"
+version: "0.26.0-jw6"
 slug: vistodajw_blink_engine
 description: Personal build of the Vistoda Blink engine (fork joinwind/vistoda-blink)
 url: https://github.com/joinwind/vistoda-blink
@@ -7,6 +7,8 @@ image: ghcr.io/joinwind/vistoda-blink-engine-dev
 arch:
   - amd64
 startup: services
+boot: auto
+watchdog: "http://[HOST]:[PORT:8099]/healthz"
 init: false
 hassio_api: true
 discovery:
