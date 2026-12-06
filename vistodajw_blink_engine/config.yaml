@@ -1,0 +1,17 @@
+name: Vistodajw Blink Engine
+version: "0.26.0-jw5"
+slug: vistodajw_blink_engine
+description: Personal build of the Vistoda Blink engine (fork joinwind/vistoda-blink)
+url: https://github.com/joinwind/vistoda-blink
+image: ghcr.io/joinwind/vistoda-blink-engine-dev
+arch:
+  - amd64
+startup: services
+init: false
+hassio_api: true
+discovery:
+  - blink_live_bridge
+ports:
+  8099/tcp: null
+ports_description:
+  8099/tcp: Private Vistoda Blink engine API
